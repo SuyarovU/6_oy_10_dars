@@ -1,0 +1,24 @@
+
+
+img{
+    height: 350px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.main-box{
+    padding: 30px;
+    width: 45%;
+    margin: 0 25px;
+}
+
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.name-price{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}

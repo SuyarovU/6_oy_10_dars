@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% load static %}
+
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+{% endblock head %}
+
+{% block content %}
+    <h2>Main dishes</h2>
+    <div class='boxes'>
+        {% for maindish in maindishes  %}
+        <div class='main-box'>
+            <img src="{{maindish.image.url}}" alt="">
+            <div>
+                <div class='name-price'>
+                    <p>{{maindish.name}}</p>
+                    <p>${{maindish.price}}</p>
+                </div>
+                <p>{{maindish.describe}}</p>
+            </div>
+        </div> 
+        {% endfor %}       
+    </div>
+{% endblock content %}

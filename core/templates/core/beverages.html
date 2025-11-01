@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% load static %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+{% endblock head %}
+
+{% block content %}
+    <h2>Beverages</h2>
+    <div class='boxes'>
+        {% for beverage in beverages  %}
+        <div class='main-box'>
+            <img src="{{beverage.image.url}}" alt="">
+            <div>
+                <div class='name-price'>
+                    <p>{{beverage.name}}</p>
+                    <p>${{beverage.price}}</p>
+                </div>
+                <p>{{beverage.describe}}</p>
+            </div>
+        </div> 
+        {% endfor %}       
+    </div>
+{% endblock content %}
